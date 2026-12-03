@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Web Teknolojileri Ödevi - Şevval İpek (Bilişim Sistemleri ve Teknolojileri)">
+    <meta property="og:title" content="Web Teknolojileri Ödevi - Şevval İpek">
+    <meta property="og:description" content="Web Teknolojileri dersi kapsamında hazırlanan görsel, video ve öğrenci bilgi sayfası.">
+    <meta property="og:type" content="website">
+    <title>Web Teknolojileri Ödevi - Şevval İpek</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Hoş Geldiniz</h1>
+            <p class="subtitle">Web Teknolojileri Ödevine Hoşgeldiniz.</p>
+        </header>
+
+        <hr>
+
+        <!-- FOTOĞRAF BÖLÜMÜ -->
+        <section aria-labelledby="foto-baslik">
+            <h2 id="foto-baslik">1. Görsel / Fotoğraf</h2>
+            <img src="assets/images/jung.jpg" alt="Carl Gustav Jung portresi" loading="lazy">
+        </section>
+
+        <hr>
+
+        <!-- VİDEO BÖLÜMÜ -->
+        <section aria-labelledby="video-baslik">
+            <h2 id="video-baslik">2. Video</h2>
+            <video controls preload="metadata" playsinline width="600">
+                <source src="assets/videos/video.mp4" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+        </section>
+
+        <hr>
+
+        <!-- TABLO BÖLÜMÜ -->
+        <section aria-labelledby="tablo-baslik">
+            <h2 id="tablo-baslik">Öğrenci Bilgi Tablosu</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Adı Soyadı</th>
+                            <th scope="col">Bölüm</th>
+                            <th scope="col">Öğrenci No</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Şevval İpek</td>
+                            <td>Bilişim Sistemleri ve Teknolojileri</td>
+                            <td>266045019</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
